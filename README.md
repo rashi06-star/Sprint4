@@ -121,3 +121,4 @@ Returns `{ letter, mode }`, where `mode` is `gemini` or `demo`.
 ## License
 
 Educational project starter. Review dependency licenses before commercial distribution.
+# Sprint4
