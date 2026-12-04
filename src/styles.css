@@ -379,14 +379,65 @@ h1 em{
     color:#35483b;
     margin:0 0 8px
 }
-.empty-state>p,.loading-state p{font-size:11px;line-height:1.7;color:#929c93;max-width:280px;margin:0}
-.empty-tip{margin-top:26px;background:#f6f8f4;border-radius:6px;padding:10px 12px;font-size:9px;color:#758477}.empty-tip span{color:#b48c55;margin-right:5px}
-.letter-preview{background:#fcfdfb;border:1px solid #edf0eb;border-radius:9px;padding:23px 22px;flex:1;color:#526056;font-size:12px;line-height:1.85;white-space:normal}
-.letter-preview p{margin:0 0 14px}.letter-preview p:last-child{margin-bottom:0}
-.letter-preview strong{color:#304637}
-.output-actions{display:flex;gap:10px;margin-top:16px}
-.copy-button,.reset-button{border-radius:7px;padding:11px 15px;font-size:10px;font-weight:700;cursor:pointer}
-.copy-button{background:#244b39;color:white;border:1px solid #244b39;flex:1}.reset-button{background:#fff;color:#607064;border:1px solid #e1e7df}
+.empty-state>p,.loading-state p{
+    font-size:11px;
+    line-height:1.7;
+    color:#929c93;
+    max-width:280px;
+    margin:0
+}
+.empty-tip{
+    margin-top:26px;
+    background:#f6f8f4;
+    border-radius:6px;
+    padding:10px 12px;
+    font-size:9px;
+    color:#758477
+}.empty-tip span{
+    color:#b48c55;
+    margin-right:5px
+}
+.letter-preview{
+    background:#fcfdfb;
+    border:1px solid #edf0eb;
+    border-radius:9px;
+    padding:23px 22px;
+    flex:1;
+    color:#526056;
+    font-size:12px;
+    line-height:1.85;
+    white-space:normal
+}
+.letter-preview p{
+    margin:0 0 14px
+}.letter-preview p:last-child{
+    margin-bottom:0
+}
+.letter-preview strong{
+    color:#304637
+}
+.output-actions{
+    display:flex;
+    gap:10px;
+    margin-top:16px
+}
+.copy-button,.reset-button{
+    border-radius:7px;
+    padding:11px 15px;
+    font-size:10px;
+    font-weight:700;
+    cursor:pointer
+}
+.copy-button{
+    background:#244b39;
+    color:white;
+    border:1px solid #244b39;
+    flex:1
+}.reset-button{
+    background:#fff;
+    color:#607064;
+    border:1px solid #e1e7df
+}
 .review-note{font-size:9px;color:#9aa39a;line-height:1.5}
 .output-footer{display:flex;justify-content:space-between;border-top:1px solid #edf0eb;padding-top:15px;margin-top:18px;color:#a1aaa1;font-size:8px;letter-spacing:.8px}
 .alert{font-size:10px;line-height:1.5;padding:10px 12px;border-radius:7px;margin:12px 0}
